@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Mathoverflow519933.mathoverflow_519933.test_three",
+    "Mathoverflow519933.diagonal_of_opposite_sums",
+    "Mathoverflow519933.associative_case"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,41 @@
+version: v0.4
+project:
+  name: 'Additive patterns in normal magic squares: two special cases of MO 519933'
+  description: Order three unconditionally, and all orders at least three with constant
+    opposite-pair sums on the main diagonal. The unrestricted conjecture remains open.
+  authors:
+  - Chapman Voris
+  license: Apache-2.0
+  responsible_maintainers:
+  - Chapman Voris
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 05B15
+  - 11B75
+sources:
+- title: A conjecture about any normal magic square satisfying one of four conditions
+  authors:
+  - Tatsunori Irie
+  type: other
+  relationship: background
+  id: https://mathoverflow.net/questions/519933
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures
+  relationship: builds-on
+  note: Uses IsNormalMagicSquare and SatisfiesCondition from FormalConjectures/Mathoverflow/519933.lean
+    under Apache-2.0.
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+  tool_setup: Lean 4.36.0 with Mathlib. Direct arithmetic and injectivity arguments.
+review:
+  status: self-assessed
+scope:
+  summary: Three proved declarations about restricted cases. The comparator challenge
+    contains three intentional placeholders.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
