@@ -1,8 +1,11 @@
 version: v0.4
 project:
   name: 'Additive patterns in normal magic squares: two special cases of MO 519933'
-  description: Order three unconditionally, and all orders at least three with constant
-    opposite-pair sums on the main diagonal. The unrestricted conjecture remains open.
+  description: >-
+    In every normal magic square of order three, the middle row forms an
+    arithmetic progression up to reversal. In order four or higher, constant
+    opposite-pair sums on the main diagonal guarantee four distinct entries
+    with equal pair sums. The unrestricted conjecture remains open.
   authors:
   - Chapman Voris
   license: Apache-2.0
@@ -19,7 +22,13 @@ sources:
   authors:
   - Tatsunori Irie
   type: other
-  relationship: background
+  relationship: adapts
+  note: >-
+    We restrict Irie's conjecture to order three and to squares whose main
+    diagonal has constant opposite-pair sums. The order-three proof uses
+    the magic sum to show that the middle row forms an arithmetic progression.
+    For larger orders the diagonal hypothesis gives four distinct entries
+    with equal pair sums. We do not prove the unrestricted conjecture.
   id: https://mathoverflow.net/questions/519933
 related_formalizations:
 - id: https://github.com/google-deepmind/formal-conjectures
